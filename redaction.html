@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#07111f"><title>Espace rédaction — Les bonnes choses Françaises</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="topline"><span class="pulse"></span> OUTIL PUBLIC DE PRÉPARATION <span class="topline-right">PAGE PUBLIQUE</span></div>
+<header class="site-header wrap"><a class="brand" href="index.html"><span class="brand-mark">BF<span>+</span></span><span class="brand-copy"><strong>LES BONNES CHOSES</strong><small>FRANÇAISES</small></span></a><a class="outline-btn" href="index.html">Voir le journal <span>↗</span></a></header>
+<main class="wrap admin-wrap">
+  <div class="admin-intro"><p class="eyebrow">OUTIL DE PRÉPARATION / 001</p><h1>Préparer un article<br><em style="color:var(--cyan);font-family:Georgia,serif;font-weight:400">en préparation.</em></h1><p>Importe les sujets collectés, prépare un article avec l'aide de ChatGPT, puis exporte les articles validés pour les ajouter au journal.</p></div>
+  <div class="notice"><strong>Important :</strong> cette page est un outil public de préparation, accessible à tous et sans mot de passe. N'y saisis aucune information confidentielle. Elle ne publie rien directement et ne remplace pas une validation éditoriale. La publication réelle se fait en ajoutant les articles approuvés à <code>articles.json</code> dans GitHub.</div>
+  <section class="admin-panel">
+    <h2>01 / Importer les sujets du jour</h2>
+    <p style="color:var(--muted);font-size:12px">Le robot quotidien dépose les nouveaux liens dans le dossier <code>inbox/</code> du dépôt GitHub. Télécharge le fichier JSON du jour puis importe-le ici.</p>
+    <div class="field"><label for="inbox-file">Fichier de sujets (.json)</label><input id="inbox-file" type="file" accept=".json,application/json"></div>
+    <div id="inbox-list" class="admin-list"><p style="color:var(--muted);font-size:12px">Aucun fichier importé.</p></div>
+  </section>
+  <section class="admin-panel">
+    <h2>02 / Préparer un article</h2>
+    <div class="field"><label for="title">Titre</label><input id="title" placeholder="Titre clair et factuel"></div>
+    <div class="field"><label for="category">Rubrique</label><select id="category"><option>Société</option><option>Économie</option><option>Technologie</option><option>Environnement</option><option>Culture</option><option>Sciences</option><option>Sport</option></select></div>
+    <div class="field"><label for="summary">Résumé (2 à 3 phrases)</label><textarea id="summary" placeholder="Résumé original, factuel et sourcé…"></textarea></div>
+    <div class="field"><label for="source">Lien vers la source principale</label><input id="source" type="url" placeholder="https://…"></div>
+    <div class="field"><label for="date">Date de l'article</label><input id="date" type="date"></div>
+    <div class="admin-actions"><button class="admin-btn" id="copy-prompt">Copier le prompt IA</button><button class="admin-btn primary" id="add-article">Ajouter à l'export</button><button class="admin-btn" id="export">Exporter les articles validés (.json)</button></div>
+    <div id="status" class="admin-status" aria-live="polite"></div>
+    <div id="prepared-list" class="admin-list"></div>
+  </section>
+  <section class="admin-panel">
+    <h2>03 / Validation et publication</h2>
+    <ol style="color:var(--muted);font-size:12px;line-height:2"><li>Relis l'article et vérifie que chaque fait est appuyé par une source.</li><li>Ajoute le contenu final dans <code>articles.json</code> (ou remplace le fichier avec ton export complet).</li><li>Envoie la modification dans GitHub et ouvre une demande de fusion.</li><li>Après ta validation et la fusion, Cloudflare Pages publie automatiquement le site.</li></ol>
+    <a class="admin-btn" href="https://github.com/" target="_blank" rel="noopener">Ouvrir GitHub ↗</a>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><p>Les bonnes choses Françaises · Espace de préparation</p><a href="index.html">Retour au journal ↗</a></div></footer>
+<script src="redaction.js"></script>
+</body></html>

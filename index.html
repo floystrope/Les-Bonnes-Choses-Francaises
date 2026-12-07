@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Les bonnes choses Françaises — un regard clair sur l'actualité française.">
+  <meta name="theme-color" content="#07111f">
+  <title>Les bonnes choses Françaises — L'actualité autrement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span class="pulse"></span> LE JOURNAL NUMÉRIQUE FRANÇAIS <span class="topline-right">ÉDITION EN LIGNE</span></div>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Accueil">
+      <span class="brand-mark">BF<span>+</span></span>
+      <span class="brand-copy"><strong>LES BONNES CHOSES</strong><small>FRANÇAISES</small></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#actualites">À la une</a><a href="#rubriques">Rubriques</a><a href="#apropos">Le journal</a>
+    </nav>
+    <a class="outline-btn" href="redaction.html">Espace rédaction <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> INFORMER • COMPRENDRE • AVANCER</p>
+        <h1>L'actualité française,<br><em>sous un autre angle.</em></h1>
+        <p class="hero-lede">Les informations qui comptent, expliquées clairement et reliées à leurs sources.</p>
+        <a class="primary-btn" href="#actualites">Explorer les actualités <span>↘</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="visual-grid"></div>
+        <div class="visual-label label-top">FR / 001 — ÉDITION</div>
+        <div class="visual-center"><span>BF</span><i>+</i></div>
+        <div class="visual-label label-bottom">L'INFORMATION EN MOUVEMENT</div>
+      </div>
+    </section>
+
+    <section class="ticker"><div class="wrap ticker-inner"><span class="ticker-tag">LE FIL</span><span id="ticker-text">Les dernières informations vérifiées et leurs sources.</span><span class="ticker-dot">●</span></div></section>
+
+    <section class="section wrap" id="actualites">
+      <div class="section-heading">
+        <div><p class="eyebrow">LE JOURNAL</p><h2>À la une <span class="accent">/</span> <small>Les dernières publications</small></h2></div>
+        <div class="updated" id="updated">Chargement des articles…</div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="Toutes">Toutes</button>
+        <button class="filter" data-category="Société">Société</button>
+        <button class="filter" data-category="Économie">Économie</button>
+        <button class="filter" data-category="Technologie">Technologie</button>
+        <button class="filter" data-category="Environnement">Environnement</button>
+        <button class="filter" data-category="Culture">Culture</button>
+        <button class="filter" data-category="Sciences">Sciences</button>
+        <button class="filter" data-category="Sport">Sport</button>
+      </div>
+      <div class="news-grid" id="news-grid">
+        <div class="empty-state"><div class="loader"></div><p>Chargement du journal…</p></div>
+      </div>
+    </section>
+
+    <section class="rubriques wrap" id="rubriques">
+      <div><p class="eyebrow">EXPLORER</p><h2>Les sujets<br><em>à suivre.</em></h2></div>
+      <div class="rubrique-list">
+        <a href="#actualites" data-jump="Société"><span>01</span> Société <b>↗</b></a>
+        <a href="#actualites" data-jump="Économie"><span>02</span> Économie <b>↗</b></a>
+        <a href="#actualites" data-jump="Technologie"><span>03</span> Technologie <b>↗</b></a>
+        <a href="#actualites" data-jump="Environnement"><span>04</span> Environnement <b>↗</b></a>
+        <a href="#actualites" data-jump="Culture"><span>05</span> Culture & patrimoine <b>↗</b></a>
+        <a href="#actualites" data-jump="Sciences"><span>06</span> Sciences <b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="about wrap" id="apropos">
+      <div class="about-symbol">BF<span>+</span></div>
+      <div><p class="eyebrow">NOTRE ENGAGEMENT</p><h2>Comprendre avant<br><em>de partager.</em></h2>
+      <p>Les bonnes choses Françaises est un projet de journal numérique indépendant. Les articles assistés par intelligence artificielle sont relus et validés par une personne avant publication. Chaque article doit renvoyer vers ses sources.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">BF<span>+</span></span><span class="brand-copy"><strong>LES BONNES CHOSES</strong><small>FRANÇAISES</small></span></a><p>© <span id="year"></span> Les bonnes choses Françaises · Projet éditorial indépendant</p><a href="redaction.html">Espace rédaction ↗</a></div></footer>
+  <script src="app.js"></script>
+</body>
+</html>
